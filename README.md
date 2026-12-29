@@ -2,6 +2,10 @@
 
 A simple Flutter application that helps prospective students predict which academic programs they are eligible for at SIBA (Sukkur IBA University) based on their test/entry score, using each program's merit threshold.
 
+## Web App
+
+🌐 [View the live web app](https://siba-calc.netlify.app/)
+
 ## Features
 
 - 📊 **Instant Eligibility Check** – Enter your test score and instantly see which programs you qualify for.
